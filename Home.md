@@ -2,14 +2,14 @@
 Начнем с самого элементарного примера. Это прекрасно, если вы не все понимаете прямо сейчас, мы поговорим подробнее.
 ### Место хранения
 `pragma solidity ^0.4.0;`
-``
+
 `contract SimpleStorage {`
 `    uint storedData;`
-``
+
 `    function set(uint x) public {`
 `        storedData = x;`
 `    }`
-``
+
 `    function get() public constant returns (uint) {`
 `        return storedData;`
 `    }`
