@@ -2,31 +2,16 @@
 Начнем с самого элементарного примера. Это прекрасно, если вы не все понимаете прямо сейчас, мы поговорим подробнее.
 ### Место хранения
 
-
-
-
-`pragma solidity ^0.4.0;
-
-   contract SimpleStorage {
-
-     uint storedData;
-
-     function set(uint x) public {
-
-     storedData = x;
-
-     }
-
-     function get() public constant returns (uint) {
-
-       return storedData;
-
-     }
-
-}`
-
-
-
+    `pragma solidity ^0.4.0;
+     contract SimpleStorage {
+       uint storedData;
+       function set(uint x) public {
+         storedData = x;
+       }
+       function get() public constant returns (uint) {
+         return storedData;
+       }
+    }`
 
 Первая строка просто говорит, что исходный код написан для Solidity версии 0.4.0 или что-то новое, что не нарушает функциональность (вплоть до версии 0.5.0, но не включая). Это делается для того, чтобы контракт не изменился по-другому с новой версией компилятора. Ключевое слово pragmaназывается таким образом, потому что, как правило, прагмы являются инструкциями для компилятора о том, как обрабатывать исходный код (например, прагма один раз ).
 
