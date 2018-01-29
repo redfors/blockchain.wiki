@@ -1,6 +1,6 @@
 # Solidity основательно
 * Структура исходного файла Solidity 
-  * Версия Pragma
+  [* Версия Pragma](https://github.com/redfors/blockchain/wiki/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D0%B8-Pragma)
 
 Version Pragma
 Importing other Source Files
