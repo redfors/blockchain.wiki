@@ -1,6 +1,6 @@
 # Solidity основательно
 * Структура исходного файла Solidity
-* * Версия Pragma
+** Версия Pragma
 
 Version Pragma
 Importing other Source Files
